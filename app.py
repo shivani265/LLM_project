@@ -3,12 +3,22 @@ from groq import Groq
 
 st.set_page_config(page_title = "myapp_llm" , layout = "centered")
 
+# SIDEBAR NAVIGATION
+st.sidebar.title("Navigation")
+
+option = st.sidebar.radio(
+    "Select Option",
+    ["Page Info", "Profile"]
+)
+
+# PAGE INFO
 if option == "Page Info":
+
     st.sidebar.title("ABOUT THE APPLICATION")
 
     st.sidebar.write("""
     **AI Interview Assistant**
-    
+
     An AI-powered web application designed to help
     students, freshers and job seekers prepare for
     technical interviews.
@@ -18,19 +28,18 @@ if option == "Page Info":
 
     st.sidebar.subheader("Purpose")
     st.sidebar.write("""
-    The main purpose of this application is to make
-    interview preparation easier, faster and more
-    effective using Artificial Intelligence.
+    This application makes interview preparation
+    easier, faster and more effective using
+    Artificial Intelligence.
     """)
 
     st.sidebar.subheader("Key Features")
     st.sidebar.write("""
-    - Generates interview questions and answers.
+    - Generates interview questions with answers.
     - Supports multiple technical job roles.
-    - Provides Beginner, Intermediate and Advanced
-      difficulty levels.
-    - Allows users to select 1 to 10 questions.
-    - Supports multiple AI language models.
+    - Beginner, Intermediate and Advanced levels.
+    - Select 1 to 10 interview questions.
+    - Supports multiple AI models.
     - Provides instant AI-generated responses.
     """)
 
@@ -46,36 +55,90 @@ if option == "Page Info":
 
     st.sidebar.subheader("Technologies Used")
     st.sidebar.write("""
-    - Python – Programming Language
-    - Streamlit – Web Application Framework
-    - Groq API – AI Model Integration
-    - LLM – Natural Language Generation
-    - GitHub – Source Code Management
+    - Python
+    - Streamlit
+    - Groq API
+    - Large Language Models (LLMs)
+    - GitHub
     """)
 
     st.sidebar.subheader("How It Works")
     st.sidebar.write("""
-    1. Select your desired job role.
-    2. Choose the difficulty level.
+    1. Select a job role.
+    2. Choose difficulty level.
     3. Select an AI model.
-    4. Choose the number of questions.
+    4. Select number of questions.
     5. Click Generate.
-    6. Get interview questions with answers.
+    6. Receive questions with answers.
     """)
 
     st.sidebar.subheader("Benefits")
     st.sidebar.write("""
-    - Improves technical interview preparation.
-    - Saves time in searching interview questions.
-    - Helps students practise different difficulty levels.
+    - Improves interview preparation.
+    - Saves preparation time.
+    - Enhances technical knowledge.
     - Supports self-learning.
-    - Builds confidence for technical interviews.
+    - Builds interview confidence.
     """)
 
     st.sidebar.divider()
-
     st.sidebar.caption("Developed by Shivani T C")
     st.sidebar.caption("Powered by Python, Streamlit and Groq")
+
+
+# PROFILE
+elif option == "Profile":
+
+    st.sidebar.title("MY PROFILE")
+    st.sidebar.subheader("Shivani T C")
+
+    st.sidebar.write("AI & ML Engineering Student")
+
+    st.sidebar.divider()
+
+    st.sidebar.subheader("Professional Summary")
+    st.sidebar.write("""
+    Passionate Artificial Intelligence and Machine
+    Learning student interested in developing
+    innovative AI applications and solving
+    real-world problems.
+    """)
+
+    st.sidebar.subheader("Education")
+    st.sidebar.write("College: Sri Devi Institute of Engineering and Technology")
+    st.sidebar.write("Degree: B.E.")
+    st.sidebar.write("Branch: Artificial Intelligence and Machine Learning")
+    st.sidebar.write("CGPA: 9.05")
+    st.sidebar.write("USN: Enter Your USN")
+
+    st.sidebar.subheader("Technical Skills")
+    st.sidebar.write("""
+    - Python
+    - Artificial Intelligence
+    - Machine Learning
+    - Deep Learning
+    - Data Analysis
+    - Streamlit
+    - GitHub
+    """)
+
+    st.sidebar.subheader("Academic Projects")
+    st.sidebar.write("""
+    1. AI Interview Assistant
+    2. Tumakuru Groundwater Assessment
+    3. Lung Cancer Detection
+    """)
+
+    st.sidebar.subheader("Career Objective")
+    st.sidebar.write("""
+    To build a successful career in Artificial
+    Intelligence and Machine Learning by applying
+    technical knowledge and developing innovative
+    technology solutions.
+    """)
+
+    st.sidebar.divider()
+    st.sidebar.caption("Thank you for visiting my profile!")
 st.title("AI Interview Assistant")
 st.caption("Launched by Shivani T C")
 st.caption("This application generates Questions and answers for interviews")
