@@ -145,7 +145,7 @@ st.caption("This application generates Questions and answers for interviews")
 role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineer", "DevOps Engineer", "Network Engineer"])
 difficulty = st.selectbox("Difficulty", ["Beginner", "Intermediate", "Advanced"])
 mymodel = st.selectbox("Model", ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"])
-num_questions = st.slider("Number of Questions", 1, 10, 5)
+num_questions = st.slider("Number of Questions", 1, 10, 1)
 key = st.secrets['GROQ_API_KEY']
 prompt = (
     f"Give {num_questions} frequently asked interview questions "
