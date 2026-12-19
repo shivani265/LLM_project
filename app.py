@@ -14,4 +14,4 @@ client = Groq(api_key = key)
 if st.button("Generate"):
   response = client.chat.completions.create(model=mymodel, messages = [{"role":"system", "content" : "You are an expert and experienced Technical Interviewer"},{"role":"user","content":prompt}],temperature=0.3)
   st.write(response.choices[0].message.content)
-st.write("Powered By GitHub and Streamlit")
+st.caption("Powered By GitHub and Streamlit")
